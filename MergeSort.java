@@ -1,5 +1,4 @@
 public class Ordenacao {
-	
 	public Ordenacao() {
 		super();
 	}
