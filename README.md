@@ -1,2 +1,2 @@
 # MergeSort
-Ordenação de vetor com recursividade Merge Sort
+Ordene um vetor com recursividade Merge Sort
